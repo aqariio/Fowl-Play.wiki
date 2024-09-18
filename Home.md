@@ -3,7 +3,7 @@
 Fowl Play is a detailed mod that adds a variety of birds. Some of them add ambience, others have useful features and all of 
 them try to annoy you as much as they can, just like real birds!
 
-Current mobs:
+Current mobs (in order of addition):
 
 - Penguin
 - Gull
@@ -12,7 +12,7 @@ Current mobs:
 - Cardinal
 - Blue Jay
 
-Planned additions:
+Planned additions (in order of priority):
 
 - Crow
 - Sparrow
