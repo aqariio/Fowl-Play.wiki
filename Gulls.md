@@ -1,2 +1,3 @@
 <img src="https://raw.githubusercontent.com/aqariio/Fowl-Play/main/src/main/resources/assets/fowlplay/gull_icon.png" alt="Gull Icon">
+
 Gulls (or seagulls) are mischievous birds who will eat anything they can get their beaks on. They prefer to hunt for fish, but if they spot any dropped food, they will swoop down and snatch it. If you can gain the trust of these birds by feeding them food frequently, they won't run away from you when approached. However, attacking a gull will make every gull nearby lose trust in you. 
