@@ -1,6 +1,6 @@
 # Contents
 
-* [Home](https://github.com/aqariio/Fowl-Play/wiki)
+- [Home](https://github.com/aqariio/Fowl-Play/wiki)
 
 * Mobs
   * [Blue Jays](https://github.com/aqariio/Fowl-Play/wiki/Blue_Jays)
