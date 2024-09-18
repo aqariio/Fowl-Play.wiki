@@ -16,10 +16,11 @@ Planned additions (in order of priority):
 
 - Crow
 - Sparrow
-- Grackle
 - Duck
 - Goose
+- Grackle
 - Falcon
 - Eagle
 - Owl
+- Woodpecker
 - Other songbirds
