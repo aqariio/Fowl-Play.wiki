@@ -1,0 +1,1 @@
+The northern cardinal is a common sight in forests.
