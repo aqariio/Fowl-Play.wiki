@@ -3,24 +3,25 @@
 Fowl Play is a detailed mod that adds a variety of birds. Some of them add ambience, others have useful features and all of 
 them try to annoy you as much as they can, just like real birds!
 
-Current mobs (in order of addition):
+_This mod is in development, and many features are missing. It's very possible that I may change some stuff that causes progress to be lost, or worlds to be corrupted. **I do not recommend using this on a long-term world.** If you could help me find some bugs, that would be awesome!_
 
-- Penguin
-- Gull
-- Robin
-- Pigeon
+Added mobs:
+
+- Penguin (Emperor penguin)
+- Gull (Herring gull and ring-billed gull)
+- Robin (American robin)
+- Pigeon (Rock pigeon)
 - Cardinal
 - Blue Jay
 
 Planned additions (in order of priority):
 
 - Crow
-- Sparrow
 - Duck
+- Hawk
 - Goose
-- Grackle
-- Falcon
 - Eagle
 - Owl
-- Woodpecker
+- Sparrow
+- Grackle
 - Other songbirds
