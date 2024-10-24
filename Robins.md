@@ -1,0 +1,1 @@
+Robins are a common sight in temperate forests.
