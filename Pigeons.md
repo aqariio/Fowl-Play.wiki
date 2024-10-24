@@ -1,0 +1,1 @@
+Pigeons can be found on rocky coasts or in villages. If there is food, you are bound to find some pigeons around.
