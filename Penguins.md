@@ -1,0 +1,1 @@
+Penguins can be found on frozen beaches or snowy plains. One might also find them swimming gracefully in frozen oceans.
