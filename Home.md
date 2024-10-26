@@ -5,7 +5,7 @@ them try to annoy you as much as they can, just like real birds!
 
 _This mod is in development, and many features are missing. It's very possible that I may change some stuff that causes progress to be lost, or worlds to be corrupted. **I do not recommend using this on a long-term world.** If you could help me find some bugs, that would be awesome!_
 
-Added mobs:
+**Added mobs:**
 
 - Penguin (Emperor penguin)
 - Gull (Herring gull and ring-billed gull)
@@ -14,14 +14,17 @@ Added mobs:
 - Cardinal
 - Blue Jay
 
-Planned additions (in order of priority):
+**Planned additions (in order of priority):**
 
-- Crow
-- Duck
-- Hawk
-- Goose
-- Eagle
-- Owl
-- Sparrow
-- Grackle
-- Other songbirds
+- Old world Sparrows (House sparrow)
+- Finches (American goldfinch, house finch)
+- Chickadees (Black-capped chickadee)
+- Crows / Ravens
+- Ducks (Mallard duck)
+- Hawks (Red tailed hawk)
+- Woodpeckers
+- Geese (Domestic goose, Canada goose)
+- Eagles (Bald eagle, golden eagle)
+- Owls (Great horned owl, snowy owl)
+- Vultures (Black vulture, turkey vulture)
+- New world Blackbirds (Red-winged blackbird, common grackle)
