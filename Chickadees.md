@@ -1,0 +1,1 @@
+Chickadees can be found in mixed, deciduous and coniferous forests.
