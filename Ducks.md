@@ -1,0 +1,1 @@
+The classic mallard duck can be found in large flocks. Look for them in wetland habitats, like lakes, rivers, swamps and marshes.
