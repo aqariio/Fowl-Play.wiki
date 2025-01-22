@@ -8,6 +8,7 @@
   * [Chickadees](https://github.com/aqariio/Fowl-Play/wiki/Chickadees)
   * [Ducks](https://github.com/aqariio/Fowl-Play/wiki/Ducks)
   * [Gulls](https://github.com/aqariio/Fowl-Play/wiki/Gulls)
+  * [Hawks](https://github.com/aqariio/Fowl-Play/wiki/Hawks)
   * [Penguins](https://github.com/aqariio/Fowl-Play/wiki/Penguins)
   * [Pigeons](https://github.com/aqariio/Fowl-Play/wiki/Pigeons)
   * [Ravens](https://github.com/aqariio/Fowl-Play/wiki/Ravens)
