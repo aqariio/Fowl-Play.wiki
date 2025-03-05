@@ -7,4 +7,4 @@ Blue jays are loud birds that are typically found in small pairs. They can be fo
 
 ## Spawning
 Blue jays spawn in all kinds of forests. Any biome tagged with "#c:is_forest", "#minecraft:is_forest", "c:is_tree_coniferous", etc. will spawn blue jays. 
-> To view or edit the complete list, the biomes are stored in the tag `tags/worldgen/spawns_blue_jays.json`
+> To view or edit the complete list, the biomes are stored in the tag `tags/worldgen/biome/spawns_blue_jays.json` in the mod's data files
