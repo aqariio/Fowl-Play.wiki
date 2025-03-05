@@ -1,1 +1,1 @@
-Blue jays can frequently be found in forests of all kinds. 
+Blue jays are loud birds that are typically found in small pairs. They can be found in all kinds of forests, from deciduous to coniferous woodlands. These birds can sometimes be difficult to find, but you can always tell they're nearby by their loud jeers.
