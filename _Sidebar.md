@@ -4,7 +4,6 @@
 
 * Help
   * [Config Guide](https://github.com/aqariio/Fowl-Play/wiki/config-guide)
-
 * Mobs
   * [Blue Jays](https://github.com/aqariio/Fowl-Play/wiki/Blue-Jays)
   * [Cardinals](https://github.com/aqariio/Fowl-Play/wiki/Cardinals)
