@@ -16,6 +16,7 @@ How far away the bird's songs can be heard from (in chunks). Songs can typically
 ## Spawning:
 #### Spawn weight
 How often the bird will spawn. A higher number will result in more spawns. (not a percentage!)
+By setting the spawn weight to 0, the bird will be prevented from spawning.
 
 #### Min group size
 The minimum number of the bird that will spawn at a time
