@@ -1,6 +1,6 @@
 **This is a short guide explaining the different options in the mod's config:**
 
-| **Config** |
+| **Contents** |
 | ------------------ |
 | [Visual](https://github.com/aqariio/Fowl-Play/wiki/config-guide#visual) |
 | [Audio](https://github.com/aqariio/Fowl-Play/wiki/config-guide#audio) |
