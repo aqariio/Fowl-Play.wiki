@@ -1,4 +1,10 @@
-This is a short guide explaining the different options in the mod's config:
+**This is a short guide explaining the different options in the mod's config:**
+
+| **Config** |
+| ------------------ |
+| [Visual](https://github.com/aqariio/Fowl-Play/wiki/config-guide#visual) |
+| [Audio](https://github.com/aqariio/Fowl-Play/wiki/config-guide#audio) |
+| [Spawning](https://github.com/aqariio/Fowl-Play/wiki/config-guide#spawning) |
 
 ## Visual:
 #### Custom chicken model:
