@@ -4,9 +4,13 @@
 
 Fowl Play adds a variety of birds to Minecraft, with the aim of giving them realistic behaviours and sounds. Unlike the fluttering parrots of the base game, the avians of this mod can all take to the skies gracefully (except flightless birds, of course). Some of them add ambience, others have useful features and all of them try to annoy you as much as they can, just like real birds!
 
+<br/>
+
 ## Disclaimer
 
 _This mod is in beta, and some features are incomplete. As always, it's possible I may change some stuff that causes progress to be lost, or worlds to be corrupted. If you could help me find some bugs, that would be awesome!_
+
+<br/>
 
 ## Mobs
 
@@ -28,17 +32,17 @@ _This mod adds a custom chicken model in the style of its other birds. The model
 
 **Planned additions (in order of priority):**
 
-- Geese (Domestic goose, Canada goose)
 - Eagles (Bald eagle, golden eagle)
 - Old world Vultures (Griffon vulture, lappet-faced vulture)
-- Woodpeckers (Downy woodpecker, pileated woodpecker, yellow-bellied sapsucker)
 - Ostriches (Common ostrich)
 - Owls (Great horned owl, snowy owl, barn owl)
+- Geese (Domestic goose, Canada goose)
+- Woodpeckers (Downy woodpecker, pileated woodpecker, yellow-bellied sapsucker)
 - Falcons (Peregrine falcon, gyrfalcon, American kestrel)
 
-## Frequently Asked Questions
-
 <br/>
+
+## Frequently Asked Questions
 
 ### Is this mod available on Forge?
 
