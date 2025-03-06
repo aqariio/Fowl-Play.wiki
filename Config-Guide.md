@@ -1,14 +1,20 @@
 **This is a short guide explaining the different options in the mod's config:**
 
+<br/>
+
 | **Contents** |
 | ------------------ |
 | [Visual](https://github.com/aqariio/Fowl-Play/wiki/config-guide#visual) |
 | [Audio](https://github.com/aqariio/Fowl-Play/wiki/config-guide#audio) |
 | [Spawning](https://github.com/aqariio/Fowl-Play/wiki/config-guide#spawning) |
 
+<br/>
+
 ## Visual:
 #### Custom chicken model:
 Whether the game should use the mod's updated chicken model
+
+<br/>
 
 ## Audio:
 _Note: Some birds do not have songs, so they do not have a song attenuation distance field._
@@ -18,6 +24,8 @@ How far away the bird's calls can be heard from (in chunks). Calls usually dimin
 
 #### Song attenuation distance:
 How far away the bird's songs can be heard from (in chunks). Songs can typically be heard from further away compared to calls.
+
+<br/>
 
 ## Spawning:
 #### Spawn weight:
