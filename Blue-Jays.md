@@ -12,3 +12,6 @@ Blue jays spawn in all kinds of forests. Any biome tagged with "#c:is_forest", "
 > To view or edit the complete list, the biomes are stored in the tag `tags/worldgen/biome/spawns_blue_jays.json` in the mod's data files
 
 Like the other ambient birds, blue jays spawn in a 64 block radius around the player, and despawn when they are more than 64 blocks away. Being a passerine bird, blue jays spawn on blocks included within the tag `tags/block/passerines_spawnable_on.json`
+
+## Behaviour
+Blue jays will perch on trees whenever they can, and sometimes fly between them.
