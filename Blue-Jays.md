@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/aqariio/Fowl-Play/main/src/main/resources/assets/fowlplay/blue_jay_flying_icon.png" alt="Blue Jay">
+
 Blue jays are loud birds that are typically found in small pairs. They can be found in all kinds of forests, from deciduous to coniferous woodlands. These birds can sometimes be difficult to find, but you can always tell they're nearby by their loud jeers.
 
 | **Contents** |
@@ -8,3 +10,5 @@ Blue jays are loud birds that are typically found in small pairs. They can be fo
 ## Spawning
 Blue jays spawn in all kinds of forests. Any biome tagged with "#c:is_forest", "#minecraft:is_forest", "c:is_tree_coniferous", etc. will spawn blue jays. 
 > To view or edit the complete list, the biomes are stored in the tag `tags/worldgen/biome/spawns_blue_jays.json` in the mod's data files
+
+Like the other ambient birds, blue jays spawn in a 64 block radius around the player, and despawn when they are more than 64 blocks away. Being a passerine bird, blue jays spawn on blocks included within the tag `tags/block/passerines_spawnable_on.json`
