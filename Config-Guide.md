@@ -17,12 +17,12 @@ Whether the game should use the mod's updated chicken model
 <br/>
 
 ## Audio:
-_Note: Some birds do not have songs, so they do not have a song attenuation distance field._
+_Note: Some birds do not have songs, so they do not have a song distance field._
 
-#### Call attenuation distance:
+#### Call distance:
 How far away the bird's calls can be heard from (in chunks). Calls usually diminish much closer than songs.
 
-#### Song attenuation distance:
+#### Song distance:
 How far away the bird's songs can be heard from (in chunks). Songs can typically be heard from further away compared to calls.
 
 <br/>
