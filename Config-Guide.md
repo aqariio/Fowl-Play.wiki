@@ -39,6 +39,8 @@ The minimum number of the bird that will spawn at a time
 #### Max group size:
 The maximum number of the bird that will spawn at a time
 
+<br/>
+
 **Warning: Min group size must be equal to or smaller than max group size! Otherwise, the game will crash 😱**
 
 _Note: The number of birds that spawn at a time is between the min group size and the max group size (inclusive)_
