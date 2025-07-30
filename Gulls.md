@@ -6,6 +6,7 @@ Gulls (or seagulls) are mischievous beach-dwelling birds who will eat anything t
 | ------------------ |
 | [Spawning](https://github.com/aqariio/Fowl-Play/wiki/gulls#spawning) |
 | [Behaviour](https://github.com/aqariio/Fowl-Play/wiki/gulls#behaviour) |
+| [Variants](https://github.com/aqariio/Fowl-Play/wiki/gulls#variants) |
 
 ## Spawning
 Gulls spawn on beaches and along seaside cliffs. Gulls are not ambient birds, and spawn in a 96 block radius around the player. Because they do not spawn on world generation, they won't spawn if the only player around is in spectator. Being classified as a shorebird, gulls spawn on blocks included within the tag `tags/block/shorebirds_spawnable_on.json`
@@ -14,4 +15,8 @@ Gulls spawn on beaches and along seaside cliffs. Gulls are not ambient birds, an
 
 ## Behaviour
 When gulls spot a fish, they will swoop down and try to snatch it from the water. However, because gulls can't dive, they won't be able to reach any fish more than 1-2 blocks below the water.
-By throwing some of your food to gulls, they will begin to trust you and will no longer fly away from you. However, attacking a gull will make every nearby gull who sees your heinous crime lose trust in you. 
+By throwing some of your food to gulls, they will begin to trust you and will no longer fly away from you. However, attacking a gull will make every nearby gull who witnessed your terrible betrayal lose trust in you. 
+
+
+## Variants
+Gulls can be found in three different variants, with each variant corresponding to a real life species. These are the Herring Gull, Ring-Billed Gull, and the Black-Backed Gull. The variants do not have any special spawning requirements; they all have the same chance of spawning.
