@@ -8,6 +8,7 @@
   * [Blue Jays](https://github.com/aqariio/Fowl-Play/wiki/Blue-Jays)
   * [Cardinals](https://github.com/aqariio/Fowl-Play/wiki/Cardinals)
   * [Chickadees](https://github.com/aqariio/Fowl-Play/wiki/Chickadees)
+  * [Crows](https://github.com/aqariio/Fowl-Play/wiki/Crows)
   * [Ducks](https://github.com/aqariio/Fowl-Play/wiki/Ducks)
   * [Gulls](https://github.com/aqariio/Fowl-Play/wiki/Gulls)
   * [Hawks](https://github.com/aqariio/Fowl-Play/wiki/Hawks)
